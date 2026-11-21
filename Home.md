@@ -6,17 +6,17 @@ Welcome to the official documentation for **HUDnopy** — an open-source Elite D
 
 ## Documentation Index
 
-1. **[Architecture](Architecture.md)**
+1. **[Architecture](Architecture)**
    - Codebase layout, telemetry ingestion pipeline, event bus, thread safety, and security architecture.
-2. **[Installation and Configuration](Installation-and-Configuration.md)**
+2. **[Installation and Configuration](Installation-and-Configuration)**
    - Building from source, game folder paths, themes, Mini-HUD overlay, alert thresholds, and custom sound libraries.
-3. **[AI Copilot and Voice (COVAS & Piper TTS)](AI-Copilot-and-Voice.md)**
+3. **[AI Copilot and Voice (COVAS & Piper TTS)](AI-Copilot-and-Voice)**
    - Configuring Ollama/LM Studio, Google Gemini, or OpenAI-compatible providers; Push-to-Talk; Hands-Free VAD; dynamic event commentary; and Piper Neural TTS.
-4. **[Frontier cAPI and Community Sync](Frontier-cAPI-and-Community-Sync.md)**
+4. **[Frontier cAPI and Community Sync](Frontier-cAPI-and-Community-Sync)**
    - Connecting Frontier Companion API (OAuth 2.0 + PKCE + DPAPI) and configuring EDDN, EDSM, and Inara.
-5. **[Web HUD and Security](Web-HUD-and-Security.md)**
+5. **[Web HUD and Security](Web-HUD-and-Security)**
    - Embedded Kestrel HTTPS/WebSocket server, access modes, session codes, VPN binding, certificate fingerprint verification, and QR pairing.
-6. **[Spansh and Commander Tools](Spansh-and-Commander-Tools.md)**
+6. **[Spansh and Commander Tools](Spansh-and-Commander-Tools)**
    - Route plotting (Neutron, Road to Riches, Exomastery, Fleet Carrier), CSV import with next-jump clipboard copy, trade routes, pristine mining rings, services, and tritium calculator.
-7. **[Keybindings and Control Deck](Keybindings-and-Control-Deck.md)**
+7. **[Keybindings and Control Deck](Keybindings-and-Control-Deck)**
    - `.binds` profile parsing, automatic Ship/SRV/On-Foot/DSS/SLF context switching, and multi-step macros.
