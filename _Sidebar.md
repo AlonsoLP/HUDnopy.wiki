@@ -10,7 +10,7 @@
 - [Spansh, GalNet & Galpedia](Spansh-GalNet-and-Galpedia)
 
 ### Voice, Audio, Alerts & Controls
-- [Alerts System (79 Native Alerts)](Alerts-System)
+- [Alerts System (81 Native Alerts)](Alerts-System)
 - [Audio Mixer & Cockpit Radio](Audio-Mixer-and-Cockpit-Radio)
 - [COVAS AI Copilot & Voice Pipeline](COVAS-AI-and-Voice)
 - [Keybindings, Macros & Control Deck](Keybindings-and-Control-Deck)
